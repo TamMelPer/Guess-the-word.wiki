@@ -1,5 +1,7 @@
 Welcome to the Guess-the-word wiki!
 
+***
+
 How we started:
 
 ```
@@ -8,6 +10,9 @@ npx create-react-app jotto
 ```
 npm install --save-dev enzyme jest-enzyme enzyme-adapter-react-16      
 ```
+
+***
+
 First component:
 Congrats.js
 This component is going to be a functional component that is going to receive the success value from its parent via props, i.e. a value that indicates if the word has been successfully guessed. It shows the congrats message if success if true and will not show it if it is false. 
