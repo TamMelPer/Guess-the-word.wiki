@@ -28,3 +28,5 @@ npm install --save prop-types
 ```
 npm install --save-dev check-prop-types   
 ```
+
+![Summary of Abstractions](https://user-images.githubusercontent.com/71432715/110104515-26d99d80-7d9f-11eb-830c-5ec2ee58865e.png)
